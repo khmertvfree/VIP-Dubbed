@@ -1,0 +1,6 @@
+{
+  "name": "Khmer Dubbed VIP",
+  "description": "AI Video Dubbing Studio for transcribing, translating to natural spoken Khmer, designing synthetic voices, and exporting watermarked MP4 videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
